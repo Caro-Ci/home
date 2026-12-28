@@ -528,27 +528,19 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.3233/978-1-61499-419-0-519
-  title: Constrained Latent Dirichlet Allocation for Subgroup Discovery with Topic
-    Rules
-  authors:
-  - ' Li Rui'
-  - ' Ahmadi Zahra'
-  - ' Kramer Stefan'
-  publisher: Frontiers in Artificial Intelligence and Applications
-  date: '2014-01-01'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/hcnzjc
   orcid: 0000-0003-1110-4756
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1145/2623330.2623609
-  title: Prototype-based learning on concept-drifting data streams
-  authors:
-  - Junming Shao
-  - Zahra Ahmadi
-  - Stefan Kramer
-  publisher: Proceedings of the 20th ACM SIGKDD international conference on Knowledge
-    discovery and data mining
-  date: '2014-08-24'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/hcnzjd
   orcid: 0000-0003-1110-4756
   plugin: orcid.py
@@ -562,51 +554,37 @@
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1007/s12530-012-9064-3
-  title: Using a classifier pool in accuracy based tracking of recurring concepts
-    in data stream classification
-  authors:
-  - Mohammad Javad Hosseini
-  - Zahra Ahmadi
-  - Hamid Beigy
-  publisher: Evolving Systems
-  date: '2012-10-09'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/hcnzjf
   orcid: 0000-0003-1110-4756
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1007/978-3-642-32584-7_27
-  title: New Management Operations on Classifiers Pool to Track Recurring Concepts
-  authors:
-  - Mohammad Javad Hosseini
-  - Zahra Ahmadi
-  - Hamid Beigy
-  publisher: Lecture Notes in Computer Science
-  date: '2012-01-01'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/hcnzjg
   orcid: 0000-0003-1110-4756
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1007/978-3-642-28931-6_50
-  title: Semi-supervised Ensemble Learning of Data Streams in the Presence of Concept
-    Drift
-  authors:
-  - Zahra Ahmadi
-  - Hamid Beigy
-  publisher: Lecture Notes in Computer Science
-  date: '2012-01-01'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/hcnzjh
   orcid: 0000-0003-1110-4756
   plugin: orcid.py
   file: orcid.yaml
 - id: doi:10.1109/ICDMW.2011.137
-  title: 'Pool and Accuracy Based Stream Classification: A New Ensemble Algorithm
-    on Data Stream Classification Using Recurring Concepts Detection'
-  authors:
-  - Mohammad Javad Hosseini
-  - Zahra Ahmadi
-  - Hamid Beigy
-  publisher: 2011 IEEE 11th International Conference on Data Mining Workshops
-  date: '2011-12-01'
+  title: ''
+  authors: []
+  publisher: ''
+  date: ''
   link: https://doi.org/fxrpp8
   orcid: 0000-0003-1110-4756
   plugin: orcid.py
