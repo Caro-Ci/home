@@ -2,6 +2,7 @@
 name: Raneen Younis
 image: team/younis.jpg
 role: postdoc
+former: true
 aliases:
   - R. Younis
   - R Younis
