@@ -1,11 +1,11 @@
 ---
-title: Research
+title: Publications
 nav:
-  order: 1
+  order: 2
   tooltip: Published works
 ---
 
-# {% include icon.html icon="fa-solid fa-microscope" %}Research
+# {% include icon.html icon="fa-solid fa-microscope" %}Publications
 
 An overview of the work from members of M2L Lab.
 
