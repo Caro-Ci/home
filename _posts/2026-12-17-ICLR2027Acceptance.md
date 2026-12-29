@@ -1,7 +1,6 @@
 ---
 title: ICLR 2027 Paper Acceptance
 tags: 
-  paper acceptance
   conference
 ---
 We are delighted to share that our paper, first authored by Souptik Sen, "[MacJEPA: Missingness-Robust Audio-Visual Recognition from Untrimmed Egocentric Videos](https://arxiv.org/abs/2610.08192)", has been accepted at the International Conference on Learning Representations.
