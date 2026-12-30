@@ -1,0 +1,33 @@
+# MacJEPA
+- id: doi:10.48550/arXiv.2610.08192
+  publisher: ICLR 2027 (to appear)
+
+# Hidden Data Challenges in Clinical Machine Learning
+- id: doi:10.48550/arXiv.2610.13350
+  date: 2026-10-09
+
+# LLM-Based Scientific Peer Review
+- id: doi:10.48550/arXiv.2606.25057
+  date: 2026-06-23
+  publisher: SIGKDD Explorations
+
+# CoDAAR
+- id: doi:10.48550/arXiv.2605.12145
+  date: 2026-05-12
+  publisher: CVPR 2026 Findings
+
+# Sheaf Diffusion
+- id: doi:10.48550/arXiv.2604.11275
+  date: 2026-04-13
+
+# Detecting Extrachromosomal DNA
+- id: doi:10.64898/2026.02.27.708546
+  date: 2026-03-02
+
+# AI Co-Scientist (CoDHy)
+- id: doi:10.48550/arXiv.2603.00612
+  date: 2026-02-28
+  publisher: IEEE ICDM 2026 (Demo Track)
+
+# Novelty Reviewer
+- id: doi:10.48550/arXiv.2602.06054
