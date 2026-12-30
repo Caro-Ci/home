@@ -611,3 +611,100 @@
   orcid: 0000-0003-1110-4756
   plugin: orcid.py
   file: orcid.yaml
+- id: doi:10.48550/arXiv.2610.08192
+  title: 'MacJEPA: Missingness-Robust Audio-Visual Recognition from Untrimmed Egocentric
+    Videos'
+  authors:
+  - Souptik Sen
+  - Zahra Ahmadi
+  publisher: ICLR 2027 (to appear)
+  date: '2026-01-01'
+  link: https://doi.org/hc2ktj
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2610.13350
+  title: Hidden Data Challenges in Clinical Machine Learning
+  authors:
+  - "Carolin Ciss\xE9e"
+  - Dennis Fast
+  - Raneen Younis
+  - "Alexander L\xF6ser"
+  - Wolfgang Nejdl
+  - Zahra Ahmadi
+  publisher: arXiv
+  date: '2026-10-09'
+  link: https://doi.org/hc2ktk
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2606.25057
+  title: 'LLM-Based Scientific Peer Review: Methods, Benchmarks, and Reliability Challenges'
+  authors:
+  - Thi Huyen Nguyen
+  - Zahra Ahmadi
+  publisher: SIGKDD Explorations
+  date: '2026-06-23'
+  link: https://doi.org/hc2ktm
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2605.12145
+  title: Cross-Modal-Domain Generalization Through Semantically Aligned Discrete Representations
+  authors:
+  - Souptik Sen
+  - Raneen Younis
+  - Zahra Ahmadi
+  publisher: CVPR 2026 Findings
+  date: '2026-05-12'
+  link: https://doi.org/hc2ktn
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2604.11275
+  title: Dynamic Sheaf Diffusion Networks with Adaptive Local Structure for Heterogeneous
+    Spatio-Temporal Graph Learning
+  authors:
+  - Abeer Mostafa
+  - Raneen Younis
+  - Zahra Ahmadi
+  publisher: arXiv
+  date: '2026-04-13'
+  link: https://doi.org/hc2ktp
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.64898/2026.02.27.708546
+  title: Detecting Extrachromosomal DNA from Routine Histopathology
+  authors:
+  - Muhammad Anwaar Khalid
+  - Michael Gratius
+  - Christopher Brown
+  - Raneen Younis
+  - Zahra Ahmadi
+  - Lukas Chavez
+  publisher: openRxiv
+  date: '2026-03-02'
+  link: https://doi.org/hc2ktq
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2603.00612
+  title: 'From Literature to Hypotheses: An AI Co-Scientist System for Biomarker-Guided
+    Drug Combination Hypothesis Generation'
+  authors:
+  - Raneen Younis
+  - Suvinava Basak
+  - Lukas Chavez
+  - Zahra Ahmadi
+  publisher: IEEE ICDM 2026 (Demo Track)
+  date: '2026-02-28'
+  link: https://doi.org/hc2ktr
+  plugin: sources.py
+  file: sources.yaml
+- id: doi:10.48550/arXiv.2602.06054
+  title: 'Novelty Reviewer: A Large-Scale Dataset and Model for Reviewer-Aligned Novelty
+    Assessment'
+  authors:
+  - Abeer Mostafa
+  - Thi Huyen Nguyen
+  - Zahra Ahmadi
+  publisher: arXiv
+  date: '2026-01-01'
+  link: https://doi.org/hc2kts
+  plugin: sources.py
+  file: sources.yaml
