@@ -611,18 +611,18 @@
   orcid: 0000-0003-1110-4756
   plugin: orcid.py
   file: orcid.yaml
-- id: doi:10.48550/arXiv.2610.08192
+- id: doi:10.48550/arxiv.2610.08192
   title: 'MacJEPA: Missingness-Robust Audio-Visual Recognition from Untrimmed Egocentric
     Videos'
   authors:
   - Souptik Sen
   - Zahra Ahmadi
-  publisher: ICLR 2027 (to appear)
+  publisher: arXiv
   date: '2026-01-01'
   link: https://doi.org/hc2ktj
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2610.13350
+- id: doi:10.48550/arxiv.2610.13350
   title: Hidden Data Challenges in Clinical Machine Learning
   authors:
   - "Carolin Ciss\xE9e"
@@ -636,7 +636,7 @@
   link: https://doi.org/hc2ktk
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2606.25057
+- id: doi:10.48550/arxiv.2606.25057
   title: 'LLM-Based Scientific Peer Review: Methods, Benchmarks, and Reliability Challenges'
   authors:
   - Thi Huyen Nguyen
@@ -646,7 +646,7 @@
   link: https://doi.org/hc2ktm
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2605.12145
+- id: doi:10.48550/arxiv.2605.12145
   title: Cross-Modal-Domain Generalization Through Semantically Aligned Discrete Representations
   authors:
   - Souptik Sen
@@ -657,7 +657,7 @@
   link: https://doi.org/hc2ktn
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2604.11275
+- id: doi:10.48550/arxiv.2604.11275
   title: Dynamic Sheaf Diffusion Networks with Adaptive Local Structure for Heterogeneous
     Spatio-Temporal Graph Learning
   authors:
@@ -683,7 +683,7 @@
   link: https://doi.org/hc2ktq
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2603.00612
+- id: doi:10.48550/arxiv.2603.00612
   title: 'From Literature to Hypotheses: An AI Co-Scientist System for Biomarker-Guided
     Drug Combination Hypothesis Generation'
   authors:
@@ -696,7 +696,7 @@
   link: https://doi.org/hc2ktr
   plugin: sources.py
   file: sources.yaml
-- id: doi:10.48550/arXiv.2602.06054
+- id: doi:10.48550/arxiv.2602.06054
   title: 'Novelty Reviewer: A Large-Scale Dataset and Model for Reviewer-Aligned Novelty
     Assessment'
   authors:
